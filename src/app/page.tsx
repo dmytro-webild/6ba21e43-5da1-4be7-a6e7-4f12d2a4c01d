@@ -125,7 +125,7 @@ export default function LandingPage() {
           title: "Happy Guests",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/chef-cutting-dough-strips_23-2148491282.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/chef-cutting-dough-strips_23-2148491282.jpg?_wi=1"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
     />
@@ -164,7 +164,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/chicken-dish-restaurant-table_7939-2121.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/chef-cutting-dough-strips_23-2148491282.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/chef-cutting-dough-strips_23-2148491282.jpg?_wi=2",
           imageAlt: "spaghetti carbonara gourmet plating",
         },
         {
